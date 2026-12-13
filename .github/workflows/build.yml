@@ -32,7 +32,7 @@ jobs:
           if (!(Test-Path "$dir/manifest.json")) { throw 'Manifest missing' }
           if (!(Test-Path "$dir/FasterDays.dll")) { throw 'DLL missing' }
           $manifest = Get-Content "$dir/manifest.json" -Raw | ConvertFrom-Json
-          if ($manifest.name -ne 'FasterDays' -or $manifest.entry -ne 'FasterDays.dll' -or $manifest.platform -ne 'client' -or $manifest.version -ne '0.1.7') { throw 'Invalid packaged manifest' }
+          if ($manifest.name -ne 'FasterDays' -or $manifest.entry -ne 'FasterDays.dll' -or $manifest.platform -ne 'client' -or $manifest.version -ne '0.1.8') { throw 'Invalid packaged manifest' }
           Copy-Item modmenu.json,README.md,SLEEP_BRIDGE.md $dir
           Copy-Item config/settings.json "$dir/settings.example.json"
           $dll = Get-ChildItem $dir -Filter *.dll | Select-Object -First 1
