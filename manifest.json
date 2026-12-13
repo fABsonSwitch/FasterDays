@@ -1,1 +1,7 @@
-{"name":"${modName}","entry":"${modFile}","version":"${modVersion}","type":"native","platform":"${modPlatform}"}
+{
+  "name": "FasterDays",
+  "entry": "FasterDays.dll",
+  "version": "0.1.3",
+  "type": "native",
+  "platform": "client"
+}
