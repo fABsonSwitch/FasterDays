@@ -1,4 +1,4 @@
-# Faster Days native — 0.1.1 source candidate
+# Faster Days native — 0.1.2 source candidate
 
 Primary target: Windows x64 Minecraft 1.26.60.5, LeviLamina 26.60.14 client (exact executable/loader guard). No binary included in the source. 26.70 is not yet supported: port against its actual client SDK before changing the guard.
 
@@ -25,3 +25,5 @@ Existing csCinematicPresentationFrame queries client objects, so it is deliberat
 ## Live acceptance (pending)
 - Compile/link exact SDK; test in copied world and multiplayer with Day Counter, all presets, external time changes, pause, exit/rejoin, daylight rule.
 - Verify sleep and extended sunrise, native packet propagation, horde triggers separately, shader FPS and network overhead.
+
+Vanilla presets bypass player scans, gamerule reads and sleep bridge polling. Identical settings rewrites no longer reset an active timelapse. The server tick listener remains registered for live configuration changes.

@@ -6,6 +6,10 @@
 #include <limits>
 namespace fd {
 constexpr int day=24000;
+constexpr std::array presets{20,15,12,10,8,5};
+constexpr std::array lapses{2,5,10,15,30,60};
+constexpr int defaultPreset=3;
+constexpr int defaultLapsePreset=2;
 constexpr std::array<int,4> ends{12000,13800,22200,24000};
 constexpr std::array<int,4> vanilla{600,90,420,90};
 struct Settings {bool enabled=true, custom=false; int minutes=10; std::array<int,4> seconds{300,45,210,45}; bool operator==(Settings const&)const=default;};
