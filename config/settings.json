@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "custom": false,
+  "preset": 3,
+  "daylight": 300,
+  "sunset": 45,
+  "night": 210,
+  "sunrise": 45,
+  "timelapse": false,
+  "timelapsePreset": 2
+}

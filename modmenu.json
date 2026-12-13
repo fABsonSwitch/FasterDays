@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/AFAlimru/ModMenuBE/main/schema/modmenu.schema.json",
+  "description": "Host-authoritative day/night acceleration; silent operation.",
+  "badges": [
+    "client"
+  ],
+  "config": {
+    "files": [
+      {
+        "path": "config/settings.json",
+        "title": "Faster Days",
+        "restartRequired": false,
+        "listedOnly": true,
+        "sections": [
+          {
+            "title": "Survival cycle",
+            "options": [
+              {
+                "key": "enabled",
+                "label": "Enable Faster Days"
+              },
+              {
+                "key": "preset",
+                "label": "Full cycle preset",
+                "min": 0,
+                "max": 5,
+                "step": 1,
+                "description": "0=20 min, 1=15, 2=12, 3=10, 4=8, 5=5"
+              },
+              {
+                "key": "custom",
+                "label": "Independent phase lengths"
+              },
+              {
+                "key": "daylight",
+                "label": "Daylight (seconds)",
+                "min": 5,
+                "max": 600,
+                "step": 1
+              },
+              {
+                "key": "sunset",
+                "label": "Sunset (seconds)",
+                "min": 5,
+                "max": 90,
+                "step": 1
+              },
+              {
+                "key": "night",
+                "label": "Night (seconds)",
+                "min": 5,
+                "max": 420,
+                "step": 1
+              },
+              {
+                "key": "sunrise",
+                "label": "Sunrise (seconds)",
+                "min": 5,
+                "max": 90,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "title": "B-roll timelapse",
+            "options": [
+              {
+                "key": "timelapse",
+                "label": "Timelapse override",
+                "description": "Advances actual days. Switch off then on in the hosted world to start a new session."
+              },
+              {
+                "key": "timelapsePreset",
+                "label": "Timelapse cycle preset",
+                "min": 0,
+                "max": 5,
+                "step": 1,
+                "description": "0=2s, 1=5s, 2=10s, 3=15s, 4=30s, 5=60s"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
