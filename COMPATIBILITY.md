@@ -1,0 +1,2 @@
+# Compatibility policy
+Native clock access remains restricted to the validated executable and loader ABI. On world entry, consume the current timelapse toggle without arming it. The versioned Cinematic Sleep lease is optional; fallback remains available. Future native SDK changes require compilation and live verification. Exact-time add-on triggers may be skipped by accelerated clocks; validate natural events before production use.
